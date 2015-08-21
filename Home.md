@@ -1,4 +1,4 @@
-#Clash of clans inside documentation project
+#Clash of clans inside documentation
 
 * [[War Weight|War Weight]]
 * [[Map Grid|Map Grid]]
