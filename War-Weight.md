@@ -1,0 +1,1 @@
+The Clan War matchmaking system in Clash of Clans bases the way it works on the data which is called “weight”. The total weight of all villages in your Clan which join the War decides who will be your next competitor.
